@@ -995,9 +995,9 @@
   },
   {
     "s": "AAA",
-    "d": "careers-calstate.aaa.com",
+    "d": "careers.mwg.aaa.com",
     "t": "aaa",
-    "u": "https://careers-calstate.aaa.com/search-results?keywords={{{s}}}",
+    "u": "https://careers.mwg.aaa.com/jobs?keyword={{{s}}}",
     "c": "Online Services",
     "sc": "Jobs"
   },
@@ -2789,6 +2789,18 @@
     "sc": "TV"
   },
   {
+    "s": "AniList (Manga)",
+    "d": "anilist.co",
+    "t": "alm",
+    "ts": [
+      "almanga",
+      "anilsitm"
+    ],
+    "u": "https://anilist.co/search/manga?search={{{s}}}",
+    "c": "Entertainment",
+    "sc": "Comics"
+  },
+  {
     "s": "Arch Linux ARM Packages",
     "d": "archlinuxarm.org",
     "t": "alarmpkg",
@@ -3119,14 +3131,6 @@
     "u": "https://www.allerstorfer.at/?s={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin"
-  },
-  {
-    "s": "All Experts",
-    "d": "www.allexperts.com",
-    "t": "allexperts",
-    "u": "https://www.allexperts.com/web?q={{{s}}}",
-    "c": "Online Services",
-    "sc": "Search"
   },
   {
     "s": "Alliance Champions Training Center",
@@ -3768,9 +3772,9 @@
   },
   {
     "s": "Internet Anagram Server",
-    "d": "new.wordsmith.org",
+    "d": "wordsmith.org",
     "t": "anag",
-    "u": "https://new.wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n",
+    "u": "https://wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n",
     "c": "Research",
     "sc": "Reference (fun)"
   },
@@ -4047,6 +4051,14 @@
     "sc": "Misc"
   },
   {
+    "s": "Anime News Network Encyclopedia",
+    "d": "www.animenewsnetwork.com",
+    "t": "anne",
+    "u": "https://www.animenewsnetwork.com/encyclopedia/search/name?only=anime&q={{{s}}}",
+    "c": "Entertainment",
+    "sc": "TV"
+  },
+  {
     "s": "Anime Planet",
     "d": "www.anime-planet.com",
     "t": "anime-planet",
@@ -4061,14 +4073,26 @@
   {
     "s": "Kitsu Anime",
     "d": "kitsu.io",
-    "t": "animes",
+    "t": "kitsu",
     "ts": [
-      "kitsu",
+      "animes",
       "ksu"
     ],
     "u": "https://kitsu.io/anime?text={{{s}}}",
     "c": "Entertainment",
     "sc": "TV"
+  },
+  {
+    "s": "Kitsu Manga",
+    "d": "kitsu.io",
+    "t": "kitsum",
+    "ts": [
+      "mangas",
+      "ksum"
+    ],
+    "u": "https://kitsu.io/manga?text={{{s}}}",
+    "c": "Entertainment",
+    "sc": "Comics"
   },
   {
     "s": "aniSearch",
@@ -4099,14 +4123,6 @@
     "d": "www.apertium.org",
     "t": "anlaf",
     "u": "https://www.apertium.org/index.eng.html?dir=nld-afr&q={{{s}}}"
-  },
-  {
-    "s": "AnimeNewsNetwork Encyclopedia",
-    "d": "www.animenewsnetwork.com",
-    "t": "anne",
-    "u": "https://www.animenewsnetwork.com/encyclopedia/search/name?only=anime&q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Comics"
   },
   {
     "s": "なんぽるとこわ別館",
@@ -8919,7 +8935,7 @@
     "s": "Bilka",
     "d": "www.bilka.dk",
     "t": "bilka",
-    "u": "https://www.bilka.dk/søg?tekst={{{s}}}",
+    "u": "https://www.bilka.dk/search/?q={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -9555,14 +9571,6 @@
     "sc": "Search (DDG)"
   },
   {
-    "s": "BlogTalkRadio",
-    "d": "blogtalkradio.com",
-    "t": "blogtalkradio",
-    "u": "https://blogtalkradio.com/search/{{{s}}}",
-    "c": "Entertainment",
-    "sc": "Audio"
-  },
-  {
     "s": "Blood on the Clocktower Wiki",
     "d": "wiki.bloodontheclocktower.com",
     "t": "botc",
@@ -9636,14 +9644,6 @@
     "u": "https://www.blu-ray.com/search/?quicksearch=1&quicksearch_country=all&quicksearch_keyword={{{s}}}&section=bluraymovies",
     "c": "Entertainment",
     "sc": "Movies"
-  },
-  {
-    "s": "Blox.pl",
-    "d": "www.blox.pl",
-    "t": "blx",
-    "u": "https://www.blox.pl/html?page=blogPublicSearch&container_search={{{s}}}",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "BrickMerge",
@@ -10972,6 +10972,17 @@
     "sc": "Cryptocurrency"
   },
   {
+    "s": "Nanexplorer",
+    "d": "nanexplorer.com",
+    "t": "xno",
+    "ts": [
+      "nanexplorer"
+    ],
+    "u": "https://nanexplorer.com/nano/account/{{{s}}}",
+    "c": "Tech",
+    "sc": "Cryptocurrency"
+  },
+  {
     "s": "Blockchain.com",
     "d": "www.blockchain.com",
     "t": "btc",
@@ -11199,6 +11210,21 @@
     "u": "https://www.bunnings.com.au/search/products?q={{{s}}}&redirectFrom=Any",
     "c": "Shopping",
     "sc": "Big box/department"
+  },
+  {
+    "s": "Bunpro",
+    "d": "bunpro.jp",
+    "t": "bunpro",
+    "ts": [
+      "文プロ"
+    ],
+    "u": "https://bunpro.jp/search?query={{{s}}}",
+    "c": "Research",
+    "sc": "Learning",
+    "fmt": [
+      "url_encode_placeholder",
+      "url_encode_space_to_plus"
+    ]
   },
   {
     "s": "bunq Together",
@@ -13351,7 +13377,11 @@
     ],
     "u": "https://www.google.com/search?q={{{s}}}&udm=50",
     "c": "Online Services",
-    "sc": "AI Chatbots"
+    "sc": "AI Chatbots",
+    "fmt": [
+      "url_encode_placeholder",
+      "url_encode_space_to_plus"
+    ]
   },
   {
     "s": "Chatters Salons",
@@ -13818,9 +13848,9 @@
   },
   {
     "s": "SoChain",
-    "d": "chain.so",
+    "d": "sochain.com",
     "t": "chs",
-    "u": "https://chain.so/address/{{{s}}}",
+    "u": "https://sochain.com/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Cryptocurrency"
   },
@@ -14436,14 +14466,6 @@
     "u": "https://nightwear.clovia.com/search/?q={{{s}}}",
     "c": "Shopping",
     "sc": "Online"
-  },
-  {
-    "s": "Clear Linux* Project",
-    "d": "clearlinux.org",
-    "t": "clr",
-    "u": "https://clearlinux.org/search?search={{{s}}}",
-    "c": "Tech",
-    "sc": "Sysadmin"
   },
   {
     "s": "東京都の図書館横断検索 | カーリル",
@@ -16323,13 +16345,13 @@
   },
   {
     "s": "CRISCO Dictionnaire Electronique des Synonymes",
-    "d": "www.crisco.unicaen.fr",
+    "d": "crisco4.unicaen.fr",
     "t": "crisco",
     "ts": [
       "synf",
       "synonyme"
     ],
-    "u": "https://www.crisco.unicaen.fr/des/synonymes/{{{s}}}",
+    "u": "https://crisco4.unicaen.fr/des/synonymes/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words intl)"
   },
@@ -16683,9 +16705,9 @@
   },
   {
     "s": "csounds",
-    "d": "www.csounds.com",
+    "d": "csound.com",
     "t": "csound",
-    "u": "https://www.csounds.com/manual/html/{{{s}}}.html",
+    "u": "https://csound.com/docs/manual/{{{s}}}.html",
     "c": "Tech",
     "sc": "Programming"
   },
@@ -17581,7 +17603,7 @@
     "ts": [
       "dbr"
     ],
-    "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe",
+    "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+is:sfw",
     "c": "Multimedia",
     "sc": "Images"
   },
@@ -17654,9 +17676,9 @@
   },
   {
     "s": "Daria Wiki",
-    "d": "www.dariawiki.org",
+    "d": "dariawiki.miraheze.org",
     "t": "daria",
-    "u": "https://www.dariawiki.org/wiki/index.php?search={{{s}}}&title=Special:Search&go=Go",
+    "u": "https://dariawiki.miraheze.org/w/index.php?search={{{s}}}&title=Special:Search&go=Go",
     "c": "Entertainment",
     "sc": "TV"
   },
@@ -19082,6 +19104,19 @@
     "sc": "Academic"
   },
   {
+    "s": "DeepWiki",
+    "d": "kagi.com",
+    "ad": "deepwiki.com",
+    "t": "deepwiki",
+    "ts": [
+      "deepw",
+      "dwi"
+    ],
+    "u": "/search?q={{{s}}}+site:deepwiki.com",
+    "c": "Tech",
+    "sc": "Programming"
+  },
+  {
     "s": "Dict.cc Deutsch-Spanisch",
     "d": "dees.dict.cc",
     "t": "dees",
@@ -19983,13 +20018,13 @@
   },
   {
     "s": "Dictionary (reference)",
-    "d": "dictionary.reference.com",
+    "d": "www.dictionary.com",
     "t": "dictionaryr",
     "ts": [
       "dref",
       "pronounce"
     ],
-    "u": "https://dictionary.reference.com/browse/{{{s}}}",
+    "u": "https://www.dictionary.com/browse/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
   },
@@ -21452,6 +21487,17 @@
     "sc": "Programming"
   },
   {
+    "s": "Windows API Documentation",
+    "d": "learn.microsoft.com",
+    "t": "winapi",
+    "ts": [
+      "win32"
+    ],
+    "u": "https://learn.microsoft.com/en-us/search/?scope=Desktop&category=Documentation&terms={{{s}}}",
+    "c": "Tech",
+    "sc": "Programming"
+  },
+  {
     "s": "DotWhat",
     "d": "dotwhat.net",
     "t": "dotwhat",
@@ -22240,14 +22286,6 @@
     "sc": "Reference"
   },
   {
-    "s": "DebTags",
-    "d": "debtags.debian.net",
-    "t": "dtag",
-    "u": "https://debtags.debian.net/search/?q={{{s}}}",
-    "c": "Tech",
-    "sc": "Sysadmin (debian)"
-  },
-  {
     "s": "DansTonChat",
     "d": "danstonchat.com",
     "t": "dtc",
@@ -22952,13 +22990,13 @@
   },
   {
     "s": "ebay.com.hk",
-    "d": "shop.ebay.com.hk",
+    "d": "www.ebay.com.hk",
     "t": "ebayhk",
     "ts": [
       "ebhk",
       "ehk"
     ],
-    "u": "https://shop.ebay.com.hk/?_nkw={{{s}}}&_sacat=See-All-Categories",
+    "u": "https://www.ebay.com.hk/sch/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -22999,25 +23037,14 @@
     "sc": "Online (marketplace)"
   },
   {
-    "s": "Ebay Kleinanzeigen",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ebaykleinanzeigen",
-    "ts": [
-      "eka"
-    ],
-    "u": "https://www.ebay-kleinanzeigen.de/s-{{{s}}}/k0",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
     "s": "ebay.com.my",
-    "d": "shop.ebay.com.my",
+    "d": "www.ebay.com.my",
     "t": "ebaymy",
     "ts": [
       "ebmy",
       "emy"
     ],
-    "u": "https://shop.ebay.com.my/?_nkw={{{s}}}&_sacat=See-All-Categories",
+    "u": "https://www.ebay.com.my/sch/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -23035,37 +23062,37 @@
   },
   {
     "s": "ebay.ph",
-    "d": "shop.ebay.ph",
+    "d": "www.ebay.ph",
     "t": "ebayph",
     "ts": [
       "ebph",
       "eph"
     ],
-    "u": "https://shop.ebay.ph/?_nkw={{{s}}}&_sacat=See-All-Categories",
+    "u": "https://www.ebay.ph/sch/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
   {
     "s": "ebay.pl",
-    "d": "shop.ebay.pl",
+    "d": "www.ebay.pl",
     "t": "ebaypl",
     "ts": [
       "ebpl",
       "epl"
     ],
-    "u": "https://shop.ebay.pl/?_nkw={{{s}}}&_sacat=See-All-Categories",
+    "u": "https://www.ebay.pl/sch/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
   {
     "s": "ebay.com.sg",
-    "d": "shop.ebay.com.sg",
+    "d": "www.ebay.com.sg",
     "t": "ebaysg",
     "ts": [
       "ebsg",
       "esg"
     ],
-    "u": "https://shop.ebay.com.sg/?_nkw={{{s}}}&_sacat=See-All-Categories",
+    "u": "https://www.ebay.com.sg/sch/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -23341,9 +23368,9 @@
   },
   {
     "s": "ECOLO",
-    "d": "www.ecolo.be",
+    "d": "ecolo.be",
     "t": "ecolo",
-    "u": "https://www.ecolo.be/spip.php?recherche={{{s}}}&page=recherche",
+    "u": "https://ecolo.be/recherche/?recherche={{{s}}}",
     "c": "Research",
     "sc": "Government"
   },
@@ -23854,68 +23881,12 @@
     "sc": "Academic"
   },
   {
-    "s": "ebay Kleinanzeigen Aachen",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekac",
-    "u": "https://www.ebay-kleinanzeigen.de/s-aachen/{{{s}}}/k0l1921",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
-    "s": "eBay Kleinanzeigen Berlin",
-    "d": "kleinanzeigen.ebay.de",
-    "t": "ekb",
-    "u": "https://kleinanzeigen.ebay.de/anzeigen/s-berlin/{{{s}}}/k0l3331",
-    "c": "Shopping",
-    "sc": "Online"
-  },
-  {
     "s": "Elektronik-Kompendium",
     "d": "www.elektronik-kompendium.de",
     "t": "ek",
     "u": "https://www.elektronik-kompendium.de/service/suchen/suchen.php?q={{{s}}}",
     "c": "Tech",
     "sc": "Blogs"
-  },
-  {
-    "s": "eBay Kleinanzeigen Hamburg",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekh",
-    "u": "https://www.ebay-kleinanzeigen.de/s-hamburg/{{{s}}}/k0l9409",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
-    "s": "Kleinanzeigen Hannover",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekhr",
-    "u": "https://www.ebay-kleinanzeigen.de/s-hannover/{{{s}}}/k0l3155",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
-    "s": "ebay Kleinanzeigen Köln",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekk",
-    "u": "https://www.ebay-kleinanzeigen.de/s-koeln/{{{s}}}/k0l945",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
-    "s": "eBay Kleinanzeigen Leipzig",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekl",
-    "u": "https://www.ebay-kleinanzeigen.de/s-leipzig/{{{s}}}/k0l4233",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
-  },
-  {
-    "s": "eBay Kleinanzeigen München",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "ekm",
-    "u": "https://www.ebay-kleinanzeigen.de/s-muenchen/{{{s}}}/k0l6411",
-    "c": "Shopping",
-    "sc": "Online (marketplace)"
   },
   {
     "s": "Ekşi Sözlük",
@@ -24162,9 +24133,9 @@
   },
   {
     "s": "Elix Dictionnaire LSF",
-    "d": "www.elix-lsf.fr",
+    "d": "dico.elix-lsf.fr",
     "t": "elix",
-    "u": "https://www.elix-lsf.fr/spip.php?page=recherche_definitions&recherche={{{s}}}&lang=fr",
+    "u": "https://dico.elix-lsf.fr/dictionnaire/{{{s}}}",
     "c": "Multimedia",
     "sc": "Docs"
   },
@@ -24365,9 +24336,9 @@
   },
   {
     "s": "eBay Motors",
-    "d": "motors.shop.ebay.com",
+    "d": "www.ebay.com",
     "t": "em",
-    "u": "https://motors.shop.ebay.com/eBay-Motors-/6000/i.html?_nkw={{{s}}}&_trksid=p2050885.m570.l1313&_rdc=1",
+    "u": "https://www.ebay.com/sch/6000/i.html?_nkw={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -24731,9 +24702,9 @@
   },
   {
     "s": "Energy Star",
-    "d": "essearch.energystar.gov",
+    "d": "search.energystar.gov",
     "t": "energystar",
-    "u": "https://essearch.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov",
+    "u": "https://search.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov",
     "c": "Research",
     "sc": "Government"
   },
@@ -25091,7 +25062,7 @@
     "sc": "Online (marketplace)"
   },
   {
-    "s": "English WIkinews",
+    "s": "English Wikinews",
     "d": "en.wikinews.org",
     "t": "enwn",
     "u": "https://en.wikinews.org/w/index.php?search={{{s}}}",
@@ -25762,17 +25733,12 @@
     "s": "ESV Bible",
     "d": "www.esv.org",
     "t": "esv",
+    "ts": [
+      "esvonline"
+    ],
     "u": "https://www.esv.org/search/?q={{{s}}}",
     "c": "Multimedia",
     "sc": "Books"
-  },
-  {
-    "s": "ESVonline",
-    "d": "www.esvonline.org",
-    "t": "esvonline",
-    "u": "https://www.esvonline.org/search/{{{s}}}/",
-    "c": "Research",
-    "sc": "Reference (religion)"
   },
   {
     "s": "etbm.ro",
@@ -26214,14 +26180,6 @@
     "u": "https://eve-search.com/search/{{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
-  },
-  {
-    "s": "EVESTA KASHI KENSAKU",
-    "d": "www.evesta.jp",
-    "t": "evesta",
-    "u": "https://www.evesta.jp/lyric/search2.php?ct=1&go=検索&a=&ca=0&l=&cl=0&k=&t={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Music (Lyrics)"
   },
   {
     "s": "EVE University Wiki",
@@ -26739,6 +26697,14 @@
     "u": "https://www.filmaffinity.com/es/advsearch2.php?q={{{s}}}:",
     "c": "Entertainment",
     "sc": "Movies"
+  },
+  {
+    "s": "Find Case Law (National Archives)",
+    "d": "caselaw.nationalarchives.gov.uk",
+    "t": "fcl",
+    "u": "https://caselaw.nationalarchives.gov.uk/search?query={{{s}}}",
+    "c": "Research",
+    "sc": "Law"
   },
   {
     "s": "Font Awesome",
@@ -28515,9 +28481,9 @@
   },
   {
     "s": "Flask WebFramework",
-    "d": "flask.pocoo.org",
+    "d": "flask.palletsprojects.com",
     "t": "flask",
-    "u": "https://flask.pocoo.org/search/?q={{{s}}}",
+    "u": "https://flask.palletsprojects.com/en/stable/search/?q={{{s}}}",
     "c": "Tech",
     "sc": "Libraries/Frameworks"
   },
@@ -30194,6 +30160,19 @@
     "sc": "Languages (other)"
   },
   {
+    "s": "Wowhead Forever",
+    "d": "forever.wowhead.com",
+    "t": "fwow",
+    "ts": [
+      "whf",
+      "wowforever",
+      "wowhf"
+    ],
+    "u": "https://forever.wowhead.com/search?q={{{s}}}",
+    "c": "Entertainment",
+    "sc": "Games (WOW)"
+  },
+  {
     "s": "Frugalware packages",
     "d": "frugalware.org",
     "t": "fwpkg",
@@ -30633,14 +30612,6 @@
     "sc": "Games (general)"
   },
   {
-    "s": "GameRankings.com",
-    "d": "www.gamerankings.com",
-    "t": "gamerankings",
-    "u": "https://www.gamerankings.com/browse.html?search={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Games (general)"
-  },
-  {
     "s": "GAMERGEN",
     "d": "www.gamergen.com",
     "t": "gamergen",
@@ -30796,14 +30767,6 @@
     "u": "https://play.google.com/store/search?q={{{s}}}",
     "c": "Online Services",
     "sc": "Google"
-  },
-  {
-    "s": "Garbarino",
-    "d": "www.garbarino.com",
-    "t": "garbarino",
-    "u": "https://www.garbarino.com/productos?q={{{s}}}",
-    "c": "Shopping",
-    "sc": "Online"
   },
   {
     "s": "Gardeners' World",
@@ -32212,14 +32175,6 @@
       "goog"
     ],
     "u": "https://www.google.com/search?q={{{s}}}"
-  },
-  {
-    "s": "Goo Jisho",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gooj",
-    "u": "https://dictionary.goo.ne.jp/srch/all/{{{s}}}/m0u/",
-    "c": "Research",
-    "sc": "Reference (words intl)"
   },
   {
     "s": "Google GR",
@@ -33657,28 +33612,12 @@
     "sc": "Domains"
   },
   {
-    "s": "goo 辞書 英和/和英 (en)",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gode",
-    "u": "https://dictionary.goo.ne.jp/word/en/{{{s}}}/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
-  },
-  {
     "s": "Guts of Darkness",
     "d": "www.gutsofdarkness.com",
     "t": "god",
     "u": "https://www.gutsofdarkness.com/god/recherche.php?r1={{{s}}}",
     "c": "Entertainment",
     "sc": "Audio"
-  },
-  {
-    "s": "goo 辞書 英和/和英",
-    "d": "dictionary.goo.ne.jp",
-    "t": "godj",
-    "u": "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m1u/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "GoDoc",
@@ -33706,14 +33645,6 @@
     "u": "https://godotengine.org/qa/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Libraries/Frameworks"
-  },
-  {
-    "s": "goo 辞書 類語",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gods",
-    "u": "https://dictionary.goo.ne.jp/thsrs/3913/meaning/m1u/{{{s}}}/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "Godville Wiki",
@@ -34037,21 +33968,15 @@
     "sc": "Google"
   },
   {
-    "s": "goo検索",
-    "d": "search.goo.ne.jp",
-    "ad": "goo.ne.jp",
-    "t": "goo",
-    "u": "https://search.goo.ne.jp/web.jsp?MT={{{s}}}&IE=UTF-8&OE=UTF-8",
+    "s": "dメニュー検索",
+    "d": "service.smt.docomo.ne.jp",
+    "t": "dmenu",
+    "ts": [
+      "goo"
+    ],
+    "u": "https://service.smt.docomo.ne.jp/portal/search/web/result.html?q={{{s}}}",
     "c": "Online Services",
     "sc": "Search (non-US)"
-  },
-  {
-    "s": "Goo国語辞典検索",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gookokugo",
-    "u": "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m0u/",
-    "c": "Online Services",
-    "sc": "Tools"
   },
   {
     "s": "The Goood Shop",
@@ -34127,9 +34052,9 @@
   },
   {
     "s": "Number Gossip",
-    "d": "www.numbergossip.com",
+    "d": "numbergossip.com",
     "t": "gossip",
-    "u": "https://www.numbergossip.com/?number={{{s}}}",
+    "u": "https://numbergossip.com/?number={{{s}}}",
     "c": "Research",
     "sc": "Learning"
   },
@@ -34930,7 +34855,11 @@
     ],
     "u": "https://docs.google.com/spreadsheets/u/0/?q={{{s}}}",
     "c": "Online Services",
-    "sc": "Google"
+    "sc": "Google",
+    "fmt": [
+      "url_encode_placeholder",
+      "url_encode_space_to_plus"
+    ]
   },
   {
     "s": "Google SI",
@@ -36754,6 +36683,14 @@
     "sc": "Academic"
   },
   {
+    "s": "Google (Web)",
+    "d": "www.google.com",
+    "t": "gweb",
+    "u": "https://www.google.com/search?udm=web&q={{{s}}}",
+    "c": "Online Services",
+    "sc": "Google"
+  },
+  {
     "s": "Google (Past Week)",
     "d": "www.google.com",
     "t": "gweek",
@@ -37506,15 +37443,6 @@
     "sc": "Blogs (intl)"
   },
   {
-    "s": "All Datasheet Catalog",
-    "d": "search.datasheetcatalog.net",
-    "ad": "datasheetcatalog.net",
-    "t": "hds",
-    "u": "https://search.datasheetcatalog.net/key/{{{s}}}",
-    "c": "Shopping",
-    "sc": "Tech"
-  },
-  {
     "s": "HDtracks.com",
     "d": "www.hdtracks.com",
     "t": "hdt",
@@ -37619,6 +37547,17 @@
     "u": "https://www.heatspring.com/app/courses/?query={{{s}}}",
     "c": "Multimedia",
     "sc": "General"
+  },
+  {
+    "s": "Hebban",
+    "d": "www.hebban.nl",
+    "t": "hebban",
+    "ts": [
+      "hbn"
+    ],
+    "u": "https://www.hebban.nl/zoeken?q={{{s}}}",
+    "c": "Multimedia",
+    "sc": "Books"
   },
   {
     "s": "HEB Grocery Company",
@@ -39407,9 +39346,9 @@
   },
   {
     "s": "hypestat",
-    "d": "www.{{{s}}}.hypestat.com",
+    "d": "hypestat.com",
     "t": "hypestat",
-    "u": "https://www.{{{s}}}.hypestat.com/",
+    "u": "https://hypestat.com/info/{{{s}}}",
     "c": "Tech",
     "sc": "Domains"
   },
@@ -39961,6 +39900,14 @@
     "u": "https://identi.ca/search/people?q={{{s}}}&search=Search",
     "c": "Online Services",
     "sc": "Social"
+  },
+  {
+    "s": "Île-de-France Mobilités",
+    "d": "www.iledefrance-mobilites.fr",
+    "t": "idfm",
+    "u": "https://www.iledefrance-mobilites.fr/#{{{s}}}",
+    "c": "Research",
+    "sc": "Travel"
   },
   {
     "s": "Idealo France",
@@ -41736,6 +41683,14 @@
     "sc": "Books"
   },
   {
+    "s": "ISBN.nl",
+    "d": "metadata.isbn.nl",
+    "t": "isbnnl",
+    "u": "https://metadata.isbn.nl/search.html?search={{{s}}}",
+    "c": "Multimedia",
+    "sc": "Books"
+  },
+  {
     "s": "isbn.nu",
     "d": "isbn.nu",
     "t": "isbnnu",
@@ -42943,9 +42898,9 @@
   },
   {
     "s": "Jinja",
-    "d": "jinja.pocoo.org",
+    "d": "jinja.palletsprojects.com",
     "t": "jj",
-    "u": "https://jinja.pocoo.org/docs/2.10/search/?q={{{s}}}",
+    "u": "https://jinja.palletsprojects.com/en/stable/search/?q={{{s}}}",
     "c": "Tech",
     "sc": "Libraries/Frameworks"
   },
@@ -43204,6 +43159,9 @@
     "s": "Japan Dict",
     "d": "www.japandict.com",
     "t": "jpd",
+    "ts": [
+      "japandict"
+    ],
     "u": "https://www.japandict.com/?s={{{s}}}",
     "c": "Online Services",
     "sc": "Tools"
@@ -43327,7 +43285,7 @@
     "s": "Jesuit Refugee Service Belgium",
     "d": "jrsbelgium.org",
     "t": "jrs",
-    "u": "https://jrsbelgium.org/spip.php?page=recherche&recherche={{{s}}}",
+    "u": "https://jrsbelgium.org/?s={{{s}}}",
     "c": "News",
     "sc": "Online"
   },
@@ -43354,14 +43312,6 @@
     "u": "https://javascript.info/search/?query={{{s}}}",
     "c": "Tech",
     "sc": "Languages (javascript)"
-  },
-  {
-    "s": "Slashdot Japan",
-    "d": "slashdot.jp",
-    "t": "/.j",
-    "u": "https://slashdot.jp/index2.pl?fhfilter={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Forum"
   },
   {
     "s": "Mozilla Developer Network (JS)",
@@ -43502,14 +43452,6 @@
     "u": "https://www.juniper.net/search/gsa/?keyword={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin (network)"
-  },
-  {
-    "s": "Juno Download",
-    "d": "www.junodownload.com",
-    "t": "junodl",
-    "u": "https://www.junodownload.com/search/?q[all][0]={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Music"
   },
   {
     "s": "juno.co.uk",
@@ -44119,12 +44061,17 @@
     "sc": "Blogs"
   },
   {
-    "s": "e-keelenõu",
-    "d": "kn.eki.ee",
+    "s": "Sõnaveeb (EKI)",
+    "d": "sonaveeb.ee",
     "t": "keel",
-    "u": "https://kn.eki.ee/?Q={{{s}}}",
+    "u": "https://sonaveeb.ee/search/unif/dlall/dsall/{{{s}}}",
     "c": "Research",
-    "sc": "Reference (words intl)"
+    "sc": "Reference (words intl)",
+    "fmt": [
+      "open_base_path",
+      "open_snap_domain",
+      "url_encode_placeholder"
+    ]
   },
   {
     "s": "Keepa",
@@ -44763,10 +44710,69 @@
     "sc": "Services"
   },
   {
-    "s": "eBay Kleinanzeigen",
-    "d": "www.ebay-kleinanzeigen.de",
-    "t": "klein",
-    "u": "https://www.ebay-kleinanzeigen.de/{{{s}}}/k0",
+    "s": "Kleinanzeigen",
+    "d": "www.kleinanzeigen.de",
+    "t": "kleinanzeigen",
+    "ts": [
+      "kad"
+    ],
+    "u": "https://www.kleinanzeigen.de/s-{{{s}}}/k0",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Aachen",
+    "d": "www.kleinanzeigen.de",
+    "t": "kaac",
+    "u": "https://www.kleinanzeigen.de/s-aachen/{{{s}}}/k0l1921",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Berlin",
+    "d": "www.kleinanzeigen.de",
+    "t": "kab",
+    "u": "https://www.kleinanzeigen.de/s-berlin/{{{s}}}/k0l3331",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Hamburg",
+    "d": "www.kleinanzeigen.de",
+    "t": "kah",
+    "u": "https://www.kleinanzeigen.de/s-hamburg/{{{s}}}/k0l9409",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Hannover",
+    "d": "www.kleinanzeigen.de",
+    "t": "kahr",
+    "u": "https://www.kleinanzeigen.de/s-hannover/{{{s}}}/k0l3155",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Köln",
+    "d": "www.kleinanzeigen.de",
+    "t": "kak",
+    "u": "https://www.kleinanzeigen.de/s-koeln/{{{s}}}/k0l945",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen Leipzig",
+    "d": "www.kleinanzeigen.de",
+    "t": "kal",
+    "u": "https://www.kleinanzeigen.de/s-leipzig/{{{s}}}/k0l4233",
+    "c": "Shopping",
+    "sc": "Online (marketplace)"
+  },
+  {
+    "s": "Kleinanzeigen München",
+    "d": "www.kleinanzeigen.de",
+    "t": "kamuc",
+    "u": "https://www.kleinanzeigen.de/s-muenchen/{{{s}}}/k0l6411",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -45020,20 +45026,20 @@
   },
   {
     "s": "The KoLwiki",
-    "d": "kol.coldfront.net",
+    "d": "wiki.kingdomofloathing.com",
     "t": "kol",
     "ts": [
       "kolw"
     ],
-    "u": "https://kol.coldfront.net/thekolwiki/index.php/Special:Search?search={{{s}}}&go=Go",
+    "u": "https://wiki.kingdomofloathing.com/Special:Search?search={{{s}}}&go=Go",
     "c": "Entertainment",
     "sc": "Games (specific)"
   },
   {
     "s": "The KoL Wiki",
-    "d": "kol.coldfront.net",
+    "d": "wiki.kingdomofloathing.com",
     "t": "kolwiki",
-    "u": "https://kol.coldfront.net/thekolwiki/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search",
+    "u": "https://wiki.kingdomofloathing.com/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search",
     "c": "Entertainment",
     "sc": "Games (general)"
   },
@@ -45289,9 +45295,9 @@
   },
   {
     "s": "KDE Git Projects",
-    "d": "projects.kde.org",
+    "d": "invent.kde.org",
     "t": "kprojects",
-    "u": "https://projects.kde.org/search?q={{{s}}}&all_words=1&projects=1&submit=Submit",
+    "u": "https://invent.kde.org/explore/projects?name={{{s}}}",
     "c": "Tech",
     "sc": "Programming"
   },
@@ -46071,12 +46077,12 @@
   },
   {
     "s": "Whitaker's Latin",
-    "d": "www.archives.nd.edu",
+    "d": "archives.nd.edu",
     "t": "lat",
     "ts": [
       "whitl"
     ],
-    "u": "https://www.archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}",
+    "u": "https://archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}",
     "c": "Research",
     "sc": "Learning (intl)"
   },
@@ -46114,7 +46120,7 @@
     "ts": [
       "lii"
     ],
-    "u": "https://www.law.cornell.edu/search/site/{{{s}}}",
+    "u": "https://www.law.cornell.edu/search/searchResultsForm.html?query={{{s}}}",
     "c": "Research",
     "sc": "Law"
   },
@@ -47861,13 +47867,14 @@
     "sc": "Video"
   },
   {
-    "s": "LiveLeak",
-    "d": "www.liveleak.com",
-    "t": "liveleak",
+    "s": "ItemFix",
+    "d": "www.itemfix.com",
+    "t": "itemfix",
     "ts": [
+      "liveleak",
       "ll"
     ],
-    "u": "https://www.liveleak.com/browse?q={{{s}}}",
+    "u": "https://www.itemfix.com/list?q={{{s}}}",
     "c": "Multimedia",
     "sc": "Video"
   },
@@ -49031,10 +49038,10 @@
   },
   {
     "s": "Lycos",
-    "d": "search.lycos.com",
+    "d": "www.lycos.com",
     "ad": "lycos.com",
     "t": "lycos",
-    "u": "https://search.lycos.com/web?q={{{s}}}",
+    "u": "https://www.lycos.com/search?kw={{{s}}}",
     "c": "Online Services",
     "sc": "Search"
   },
@@ -49204,28 +49211,6 @@
     "u": "https://wiki.mabinogiworld.com/index.php?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
-  },
-  {
-    "s": "Macmillan Dictionary (British)",
-    "d": "www.macmillandictionary.com",
-    "t": "macbrit",
-    "ts": [
-      "mm"
-    ],
-    "u": "https://www.macmillandictionary.com/dictionary/british/{{{s}}}",
-    "c": "Online Services",
-    "sc": "Tools"
-  },
-  {
-    "s": "Macmillan Dictionary",
-    "d": "www.macmillandictionary.com",
-    "t": "macdic",
-    "ts": [
-      "macmillan"
-    ],
-    "u": "https://www.macmillandictionary.com/dictionary/american/{{{s}}}",
-    "c": "Research",
-    "sc": "Reference (words)"
   },
   {
     "s": "Macewan Library",
@@ -49566,14 +49551,6 @@
     "sc": "Blogs"
   },
   {
-    "s": "MakeupAlley",
-    "d": "www.makeupalley.com",
-    "t": "makeupalley",
-    "u": "https://www.makeupalley.com/search.asp?q={{{s}}}&x=0&y=0",
-    "c": "Research",
-    "sc": "Topical"
-  },
-  {
     "s": "MakeUseOf",
     "d": "www.makeuseof.com",
     "t": "makeuseof",
@@ -49601,12 +49578,37 @@
     "sc": "Misc"
   },
   {
-    "s": "MyAnimeList Search All",
+    "s": "MyAnimeList",
     "d": "myanimelist.net",
-    "t": "malall",
+    "t": "mal",
+    "ts": [
+      "malist",
+      "malall",
+      "myanimelist"
+    ],
     "u": "https://myanimelist.net/search/all?q={{{s}}}",
     "c": "Entertainment",
     "sc": "TV"
+  },
+  {
+    "s": "MyAnimeList (Anime)",
+    "d": "myanimelist.net",
+    "t": "mala",
+    "u": "https://myanimelist.net/anime.php?q={{{s}}}",
+    "c": "Entertainment",
+    "sc": "TV"
+  },
+  {
+    "s": "MyAnimeList (Manga)",
+    "d": "myanimelist.net",
+    "t": "malm",
+    "ts": [
+      "mml",
+      "manga"
+    ],
+    "u": "https://myanimelist.net/manga.php?q={{{s}}}",
+    "c": "Entertainment",
+    "sc": "Comics"
   },
   {
     "s": "Málið",
@@ -49615,18 +49617,6 @@
     "u": "https://malid.is/leit/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
-  },
-  {
-    "s": "MyAnimeList",
-    "d": "myanimelist.net",
-    "t": "malist",
-    "ts": [
-      "mal",
-      "myanimelist"
-    ],
-    "u": "https://myanimelist.net/anime.php?q={{{s}}}",
-    "c": "News",
-    "sc": "Specialty"
   },
   {
     "s": "Mall.cz",
@@ -49711,37 +49701,10 @@
     "sc": "Comics"
   },
   {
-    "s": "Mangahigh",
-    "d": "www.mangahigh.com",
-    "t": "mangahigh",
-    "u": "https://www.mangahigh.com/browse/?q={{{s}}}",
-    "c": "Research",
-    "sc": "Academic (math/cs)"
-  },
-  {
-    "s": "MyAnimeList Manga",
-    "d": "myanimelist.net",
-    "t": "manga",
-    "ts": [
-      "mml"
-    ],
-    "u": "https://myanimelist.net/manga.php?q={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Books"
-  },
-  {
     "s": "mangarock",
     "d": "mangarock.com",
     "t": "mangarock",
     "u": "https://mangarock.com/search?q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Comics"
-  },
-  {
-    "s": "Kitsu Manga",
-    "d": "kitsu.io",
-    "t": "mangas",
-    "u": "https://kitsu.io/manga?text={{{s}}}",
     "c": "Entertainment",
     "sc": "Comics"
   },
@@ -49776,7 +49739,8 @@
     "s": "Mankier",
     "d": "www.mankier.com",
     "t": "mankier",
-    "u": "https://www.mankier.com/?q={{{s}}}",
+    "u": "https://www.mankier.com/?q=$2&sections=$1",
+    "x": "^(?:(\\d\\w*)\\s+)?(.+)$",
     "c": "Tech",
     "sc": "Sysadmin (man)"
   },
@@ -50556,12 +50520,12 @@
   },
   {
     "s": "Mapa Interactivo de Buenos Aires",
-    "d": "mapa.buenosaires.gov.ar",
+    "d": "mapa.buenosaires.gob.ar",
     "t": "mbs",
     "ts": [
       "mdbs"
     ],
-    "u": "https://mapa.buenosaires.gov.ar/buscador/?dir={{{s}}}",
+    "u": "https://mapa.buenosaires.gob.ar/buscador/?dir={{{s}}}",
     "c": "Online Services",
     "sc": "Maps"
   },
@@ -50707,7 +50671,8 @@
     "d": "www.metacritic.com",
     "t": "mc",
     "ts": [
-      "metacritic"
+      "metacritic",
+      "gamerankings"
     ],
     "u": "https://www.metacritic.com/search/{{{s}}}/",
     "c": "Online Services",
@@ -50912,9 +50877,9 @@
   },
   {
     "s": "Minecraft wiki poland",
-    "d": "minecraft-pl.gamepedia.com",
+    "d": "minewiki.pl",
     "t": "mc-pl",
-    "u": "https://minecraft-pl.gamepedia.com/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź",
+    "u": "https://minewiki.pl/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź",
     "c": "Entertainment",
     "sc": "Games (Minecraft)"
   },
@@ -51708,9 +51673,9 @@
   },
   {
     "s": "Eglise info",
-    "d": "egliseinfo.catholique.fr",
+    "d": "messes.info",
     "t": "messeinfo",
-    "u": "https://egliseinfo.catholique.fr/horaires/{{{s}}}",
+    "u": "https://messes.info/horaires/{{{s}}}",
     "c": "Online Services",
     "sc": "Search (non-US)"
   },
@@ -52956,9 +52921,9 @@
   },
   {
     "s": "Moby Thesaurus",
-    "d": "www.moby-thesaurus.org",
+    "d": "moby-thesaurus.org",
     "t": "mobythes",
-    "u": "https://www.moby-thesaurus.org/search?q={{{s}}}",
+    "u": "https://moby-thesaurus.org/search?q={{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
   },
@@ -54113,14 +54078,6 @@
     "sc": "Games (Minecraft)"
   },
   {
-    "s": "Makeup Alley",
-    "d": "makeupalley.com",
-    "t": "mua",
-    "u": "https://makeupalley.com/search.asp?q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Blogs (intl)"
-  },
-  {
     "s": "Mubi",
     "d": "mubi.com",
     "t": "mubi",
@@ -54990,9 +54947,9 @@
   },
   {
     "s": "NASA",
-    "d": "nasasearch.nasa.gov",
+    "d": "www.nasa.gov",
     "t": "nasa",
-    "u": "https://nasasearch.nasa.gov/search?query={{{s}}}&affiliate=nasa&utf8=%E2%9C%93",
+    "u": "https://www.nasa.gov/?search={{{s}}}",
     "c": "Research",
     "sc": "Government"
   },
@@ -55635,9 +55592,9 @@
   },
   {
     "s": "NESDev Wiki",
-    "d": "wiki.nesdev.com",
+    "d": "www.nesdev.org",
     "t": "nesdev",
-    "u": "https://wiki.nesdev.com/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1",
+    "u": "https://www.nesdev.org/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1",
     "c": "Tech",
     "sc": "Programming"
   },
@@ -56489,14 +56446,6 @@
     "u": "https://wiki.nixos.org/w/index.php?search={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin"
-  },
-  {
-    "s": "NixOS Packages",
-    "d": "nixos.org",
-    "t": "nixpkg",
-    "u": "https://nixos.org/nixos/packages.html?query={{{s}}}",
-    "c": "Tech",
-    "sc": "Downloads"
   },
   {
     "s": "MyNixOS",
@@ -57809,17 +57758,6 @@
     "sc": "Online"
   },
   {
-    "s": "Open Clip Art Library",
-    "d": "www.openclipart.org",
-    "t": "ocal",
-    "ts": [
-      "oca"
-    ],
-    "u": "https://www.openclipart.org/search/?query={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Images"
-  },
-  {
     "s": "OCaml Lib Ref",
     "d": "caml.inria.fr",
     "t": "ocaml",
@@ -58209,13 +58147,13 @@
     "sc": "Games (general)"
   },
   {
-    "s": "Oil and Gas Job Search",
-    "d": "www.oilandgasjobsearch.com",
+    "s": "Energy JobSearch",
+    "d": "energyjobsearch.com",
     "t": "ogjs",
     "ts": [
       "oilandgas"
     ],
-    "u": "https://www.oilandgasjobsearch.com/Oil-and-Gas-Jobs/Search/{{{s}}}",
+    "u": "https://energyjobsearch.com/jobs?title={{{s}}}",
     "c": "Online Services",
     "sc": "Jobs"
   },
@@ -58570,6 +58508,14 @@
       "ost"
     ],
     "u": "https://www.openstreetmap.org/search?query={{{s}}}",
+    "c": "Online Services",
+    "sc": "Maps"
+  },
+  {
+    "s": "OsmAnd",
+    "d": "osmand.net",
+    "t": "osmand",
+    "u": "https://osmand.net/map/search/result/?query={{{s}}}",
     "c": "Online Services",
     "sc": "Maps"
   },
@@ -58994,6 +58940,10 @@
     "s": "OpenClipart",
     "d": "openclipart.org",
     "t": "openclipart",
+    "ts": [
+      "ocal",
+      "oca"
+    ],
     "u": "https://openclipart.org/search/?query={{{s}}}",
     "c": "Multimedia",
     "sc": "Images"
@@ -59799,9 +59749,9 @@
   },
   {
     "s": "OStadium",
-    "d": "ostadium.com",
+    "d": "www.ostadium.com",
     "t": "ostadium",
-    "u": "https://ostadium.com/search?q={{{s}}}",
+    "u": "https://www.ostadium.com/search?q={{{s}}}",
     "c": "Entertainment",
     "sc": "Sports"
   },
@@ -60382,13 +60332,13 @@
     "sc": "Languages (javascript)"
   },
   {
-    "s": "Perl 6 Modules Directory",
-    "d": "modules.perl6.org",
+    "s": "Raku Land",
+    "d": "raku.land",
     "t": "p6mod",
     "ts": [
       "perlmod6"
     ],
-    "u": "https://modules.perl6.org/search/?q={{{s}}}",
+    "u": "https://raku.land/?q={{{s}}}",
     "c": "Tech",
     "sc": "Language (perl)"
   },
@@ -60518,9 +60468,9 @@
   },
   {
     "s": "Palatine Public Library",
-    "d": "encore.palatinelibrary.org",
+    "d": "palatinelibrary.bibliocommons.com",
     "t": "palatinelibrary",
-    "u": "https://encore.palatinelibrary.org/iii/encore/search?target={{{s}}}",
+    "u": "https://palatinelibrary.bibliocommons.com/v2/search?query={{{s}}}&searchType=smart&searchScope=CCS_PALATINE",
     "c": "Research",
     "sc": "Local"
   },
@@ -63009,15 +62959,16 @@
   },
   {
     "s": "Pubmed",
-    "d": "www.ncbi.nlm.nih.gov",
+    "d": "pubmed.ncbi.nlm.nih.gov",
     "t": "pmd",
     "ts": [
       "pmid",
       "pm",
       "pubmed",
-      "pub"
+      "pub",
+      "publabs"
     ],
-    "u": "https://www.ncbi.nlm.nih.gov/pubmed/?term={{{s}}}",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/?term={{{s}}}",
     "c": "Research",
     "sc": "Academic"
   },
@@ -63151,28 +63102,12 @@
     "sc": "Social news/links"
   },
   {
-    "s": "Pocket Explore",
-    "d": "www.getpocket.com",
-    "t": "pocketexplore",
-    "u": "https://www.getpocket.com/explore/{{{s}}}",
-    "c": "News",
-    "sc": "Aggregators"
-  },
-  {
     "s": "Pocket Gamer",
     "d": "www.pocketgamer.co.uk",
     "t": "pocketgamer",
     "u": "https://www.pocketgamer.co.uk/latest.asp?srch={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (general)"
-  },
-  {
-    "s": "Pocket",
-    "d": "app.getpocket.com",
-    "t": "pocket",
-    "u": "https://app.getpocket.com/search/{{{s}}}",
-    "c": "Online Services",
-    "sc": "Tools"
   },
   {
     "s": "Pocket Tactics",
@@ -63419,7 +63354,7 @@
     "s": "Pollin Electronic",
     "d": "www.pollin.de",
     "t": "pollin",
-    "u": "https://www.pollin.de/shop/suchergebnis.html?S_TEXT={{{s}}}",
+    "u": "https://www.pollin.de/search?search={{{s}}}",
     "c": "Shopping",
     "sc": "Tech"
   },
@@ -64885,14 +64820,6 @@
     "sc": "Games (specific)"
   },
   {
-    "s": "PubMed Labs",
-    "d": "pubmed.ncbi.nlm.nih.gov",
-    "t": "publabs",
-    "u": "https://pubmed.ncbi.nlm.nih.gov/?term={{{s}}}",
-    "c": "Research",
-    "sc": "Academic"
-  },
-  {
     "s": "PUBLC",
     "d": "publc.com",
     "t": "publc",
@@ -65524,7 +65451,7 @@
     "s": "QRZ.com",
     "d": "www.qrz.com",
     "t": "qrz",
-    "u": "https://www.qrz.com/db/?callsign={{{s}}}&cmd=Search",
+    "u": "https://www.qrz.com/db/{{{s}}}",
     "c": "Entertainment",
     "sc": "Misc"
   },
@@ -65680,14 +65607,6 @@
     "u": "https://quickdocs.org/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Languages (lisp)"
-  },
-  {
-    "s": "Quirky",
-    "d": "www.quirky.com",
-    "t": "quirky",
-    "u": "https://www.quirky.com/search?query={{{s}}}",
-    "c": "Tech",
-    "sc": "Design"
   },
   {
     "s": "Quizlet",
@@ -69310,7 +69229,7 @@
     "s": "Rate Your Music genre search",
     "d": "rateyourmusic.com",
     "t": "rymgenre",
-    "u": "https://rateyourmusic.com/search?searchtype=g&searchterm={{{s}}}",
+    "u": "https://rateyourmusic.com/search?searchtype=h&searchterm={{{s}}}",
     "c": "Multimedia",
     "sc": "Music"
   },
@@ -70846,9 +70765,9 @@
   },
   {
     "s": "www.sechenovclinic.ru",
-    "d": "www.sechenovclinic.ru",
+    "d": "sechenovclinic.ru",
     "t": "sechenovclinic",
-    "u": "https://www.sechenovclinic.ru/search/index.php?q={{{s}}}",
+    "u": "https://sechenovclinic.ru/search/?q={{{s}}}",
     "c": "Research",
     "sc": "Health"
   },
@@ -71207,9 +71126,9 @@
   },
   {
     "s": "sesli sözlük",
-    "d": "www.seslisozluk.com",
+    "d": "www.seslisozluk.net",
     "t": "seslisozluk",
-    "u": "https://www.seslisozluk.com/?word={{{s}}}",
+    "u": "https://www.seslisozluk.net/?word={{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
   },
@@ -71916,6 +71835,13 @@
     "u": "https://www.similarweb.com/website/{{{s}}}",
     "c": "Online Services",
     "sc": "Tools"
+  },
+  {
+    "s": "Simkl",
+    "d": "simkl.com",
+    "t": "simkl",
+    "u": "https://simkl.com/search/?type=all&q={{{s}}}",
+    "c": "Entertainment"
   },
   {
     "s": "Simkl Anime",
@@ -72958,10 +72884,10 @@
     "sc": "Misc"
   },
   {
-    "s": "Smulweb",
-    "d": "www.smulweb.nl",
+    "s": "Jumbo Recepten (Smulweb)",
+    "d": "www.jumbo.com",
     "t": "smulweb",
-    "u": "https://www.smulweb.nl/recepten/{{{s}}}",
+    "u": "https://www.jumbo.com/recepten/zoeken?searchTerms={{{s}}}",
     "c": "Research",
     "sc": "Food"
   },
@@ -73336,14 +73262,6 @@
     "u": "https://sofifa.com/players?keyword={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (general)"
-  },
-  {
-    "s": "Soft32",
-    "d": "www.soft32.com",
-    "t": "soft32",
-    "u": "https://www.soft32.com/search/?k={{{s}}}&submit=",
-    "c": "Shopping",
-    "sc": "Tech"
   },
   {
     "s": "Softpedia",
@@ -74524,10 +74442,10 @@
     "sc": "Reference (words)"
   },
   {
-    "s": "Bos.zrs-sazu.si",
-    "d": "bos.zrc-sazu.si",
+    "s": "Fran (SSKJ)",
+    "d": "fran.si",
     "t": "sskj",
-    "u": "https://bos.zrc-sazu.si/cgi/a03.exe?name=sskj_testa&expression={{{s}}}&hs=1",
+    "u": "https://fran.si/iskanje?FilteredDictionaryIds=130&Query={{{s}}}",
     "c": "Online Services",
     "sc": "Tools"
   },
@@ -75491,10 +75409,10 @@
     "sc": "Downloads (add-ons)"
   },
   {
-    "s": "Submarino",
-    "d": "www.submarino.com.br",
+    "s": "Americanas (Submarino)",
+    "d": "www.americanas.com.br",
     "t": "submarino",
-    "u": "https://www.submarino.com.br/busca?conteudo={{{s}}}",
+    "u": "https://www.americanas.com.br/s?q={{{s}}}",
     "c": "Shopping",
     "sc": "Online"
   },
@@ -76011,12 +75929,12 @@
   },
   {
     "s": "Swiss Post",
-    "d": "www.post.ch",
+    "d": "mys.post.ch",
     "t": "swisspost",
     "ts": [
       "postch"
     ],
-    "u": "https://www.post.ch/EasyTrack/submitParcelData.do?formattedParcelCodes={{{s}}}",
+    "u": "https://mys.post.ch/my-consignments/deeplink-search?formattedParcelCodes={{{s}}}",
     "c": "Online Services",
     "sc": "Tracking"
   },
@@ -76960,9 +76878,9 @@
   },
   {
     "s": "TCLers Wiki",
-    "d": "wiki.tcl.tk",
+    "d": "wiki.tcl-lang.org",
     "t": "tcl",
-    "u": "https://wiki.tcl.tk/_/search?S={{{s}}}&_charset_=UTF-8",
+    "u": "https://wiki.tcl-lang.org/search?Q={{{s}}}",
     "c": "Tech",
     "sc": "Languages (other)"
   },
@@ -79949,9 +79867,9 @@
   },
   {
     "s": "Trome",
-    "d": "trome.pe",
+    "d": "trome.com",
     "t": "trome",
-    "u": "https://trome.pe/buscar/?query={{{s}}}",
+    "u": "https://trome.com/buscar/{{{s}}}/todas/descendiente/",
     "c": "News",
     "sc": "Newspaper"
   },
@@ -80623,10 +80541,10 @@
     "sc": "TV"
   },
   {
-    "s": "tvi24",
-    "d": "www.tvi24.iol.pt",
+    "s": "TVI Notícias",
+    "d": "tvi.iol.pt",
     "t": "tvi",
-    "u": "https://www.tvi24.iol.pt/pesquisa/{{{s}}}",
+    "u": "https://tvi.iol.pt/noticias/search?pagina=1&pesquisa={{{s}}}",
     "c": "News",
     "sc": "Newspaper"
   },
@@ -80683,14 +80601,6 @@
     "d": "www.tvspielfilm.de",
     "t": "tvspielfilm",
     "u": "https://www.tvspielfilm.de/suche/?q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "TV"
-  },
-  {
-    "s": "TVShow Time",
-    "d": "www.tvshowtime.com",
-    "t": "tvst",
-    "u": "https://www.tvshowtime.com/en/search?q={{{s}}}",
     "c": "Entertainment",
     "sc": "TV"
   },
@@ -81181,13 +81091,14 @@
     "sc": "Sysadmin (Ubuntu)"
   },
   {
-    "s": "Ubuntu Forums",
-    "d": "ubuntuforums.org",
-    "t": "ubuntuforums",
+    "s": "Ubuntu Discourse",
+    "d": "discourse.ubuntu.com",
+    "t": "ubuntudiscourse",
     "ts": [
+      "ubuntuforums",
       "ubuntuf"
     ],
-    "u": "https://ubuntuforums.org/search.php?do=process&query={{{s}}}",
+    "u": "https://discourse.ubuntu.com/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin (Ubuntu)"
   },
@@ -81505,14 +81416,6 @@
     "u": "https://www.uhasselt.be/google-search?q={{{s}}}",
     "c": "Research",
     "sc": "Academic"
-  },
-  {
-    "s": "Uiba",
-    "d": "uiba.co",
-    "t": "uiba",
-    "u": "https://uiba.co/?s={{{s}}}",
-    "c": "Online Services",
-    "sc": "Jobs"
   },
   {
     "s": "Ultralingua",
@@ -85358,7 +85261,8 @@
     "d": "www.wikidex.net",
     "t": "wkdx",
     "ts": [
-      "wdx"
+      "wdx",
+      "wdex"
     ],
     "u": "https://www.wikidex.net/index.php?title=Especial:Buscar&search={{{s}}}",
     "c": "Entertainment",
@@ -85872,9 +85776,9 @@
   },
   {
     "s": "Warframe Wiki (DE)",
-    "d": "de.warframe.wikia.com",
+    "d": "de.wiki.warframe.com",
     "t": "wfde",
-    "u": "https://de.warframe.wikia.com/wiki/Spezial:Suche?search={{{s}}}",
+    "u": "https://de.wiki.warframe.com/w/Spezial:Suche?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
   },
@@ -86117,9 +86021,9 @@
   },
   {
     "s": "Whitaker's Words English",
-    "d": "www.archives.nd.edu",
+    "d": "archives.nd.edu",
     "t": "whitakers",
-    "u": "https://www.archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}",
+    "u": "https://archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}",
     "c": "Research",
     "sc": "Academic"
   },
@@ -87826,10 +87730,10 @@
     "sc": "Games (WOW)"
   },
   {
-    "s": "Wowpedia",
-    "d": "www.wowpedia.org",
+    "s": "Warcraft Wiki",
+    "d": "warcraft.wiki.gg",
     "t": "wowpedia",
-    "u": "https://www.wowpedia.org/index.php?title=Special:Search&search={{{s}}}",
+    "u": "https://warcraft.wiki.gg/wiki/Special:Search?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (WOW)"
   },
@@ -87952,7 +87856,7 @@
     "sc": "Search"
   },
   {
-    "s": "Wirtualn Polska",
+    "s": "Wirtualna Polska",
     "d": "szukaj.wp.pl",
     "t": "wppl",
     "u": "https://szukaj.wp.pl/szukaj.html?q={{{s}}}",
@@ -89308,9 +89212,9 @@
   },
   {
     "s": "Yahoo! Auctions Japan",
-    "d": "auctions.search.yahoo.co.jp",
+    "d": "auctions.yahoo.co.jp",
     "t": "yajp",
-    "u": "https://auctions.search.yahoo.co.jp/search?p={{{s}}}",
+    "u": "https://auctions.yahoo.co.jp/search/search?p={{{s}}}",
     "c": "Shopping",
     "sc": "Online (marketplace)"
   },
@@ -90377,7 +90281,7 @@
     "s": "Ayuntamiento de Zaragoza",
     "d": "www.zaragoza.es",
     "t": "zaragoza",
-    "u": "https://www.zaragoza.es/ciudad/servicios/buscar_Web?q={{{s}}}",
+    "u": "https://www.zaragoza.es/sede/servicio/buscador/?query={{{s}}}",
     "c": "Online Services",
     "sc": "Search (non-US)"
   },
@@ -91021,6 +90925,9 @@
     "d": "search.nixos.org",
     "ad": "nixos.org",
     "t": "nixpkgs",
+    "ts": [
+      "nixpkg"
+    ],
     "u": "https://search.nixos.org/packages?query={{{s}}}",
     "c": "Tech",
     "sc": "Languages (nix)"
@@ -92990,14 +92897,6 @@
     "u": "https://pt.wikipedia.org/wiki/{{{s}}}",
     "c": "Research",
     "sc": "Learning"
-  },
-  {
-    "s": "Pokemon Wiki",
-    "d": "es.pokemon.wikia.com",
-    "t": "wdex",
-    "u": "https://es.pokemon.wikia.com/wiki/Especial:Buscar?query={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Games (Pokemon)"
   },
   {
     "s": "Wikipedia Euskaraz (in Basque)",
